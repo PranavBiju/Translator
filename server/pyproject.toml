@@ -1,0 +1,18 @@
+[project]
+name = "youtube-dub-helper"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "yt-dlp[default]",
+  "deno",
+  "av",
+  "numpy",
+  "faster-whisper",
+  "kokoro-onnx",
+  "httpx",
+  "pyopenjtalk-plus>=0.4.1.post11",
+]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'win32'", "sys_platform == 'darwin'"]
